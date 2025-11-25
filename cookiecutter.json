@@ -1,0 +1,11 @@
+{
+  "project_name": "My Research Project",
+  "project_slug": "{{ cookiecutter.project_name | lower | replace(' ', '_') }}",
+  "module_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
+  "lean_prefix": "{{ cookiecutter.project_name | replace(' ', '') }}",
+  "author_name": "Your Name",
+  "tier": ["Seed", "Growing", "Full"],
+  "include_cpp": ["n", "y"],
+  "include_mathematica": ["n", "y"],
+  "include_lean": ["n", "y"]
+}
